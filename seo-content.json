@@ -65,5 +65,66 @@
       "url": "https://consumeraffairs.nic.in/",
       "note": "Consumer information and grievance resources for service contracts."
     }
+  ],
+  "dateModified": "2026-12-01",
+  "relatedGuides": [
+    {
+      "slug": "gym-membership-equipment-coaching-and-hygiene-checklist",
+      "kicker": "Practical planning guide",
+      "categoryLabel": "gym",
+      "title": "Choosing a Gym: Equipment, Coaching, Membership Terms and Hygiene",
+      "description": "Compare gyms using practical checks for equipment, trainer credentials, membership terms, hygiene, accessibility and safety.",
+      "intro": "A nearby gym listing helps you discover facilities, but it does not confirm membership prices, current hours, equipment condition or trainer availability. Visit or contact the gym, ask for the written terms and choose a facility that suits your needs and comfort level.",
+      "sections": [
+        {
+          "heading": "Inspect the equipment and training environment",
+          "body": "Look for well-maintained equipment, clear spacing and safe use instructions. Ask how faults are reported and whether staff are available to help with unfamiliar machines. A photo gallery or directory pin cannot show current maintenance or how crowded the gym is at the time you plan to train.",
+          "points": [
+            "Check equipment condition and visible maintenance practices.",
+            "Ask when the gym is busiest if crowding matters to you.",
+            "Confirm whether orientation is provided for new members."
+          ]
+        },
+        {
+          "heading": "Check coaching and membership terms",
+          "body": "Ask about trainer qualifications, session availability and what is included in a membership. Read the renewal, cancellation, pause and refund terms before paying. If you have a health concern or have been advised to limit activity, seek appropriate medical guidance before starting a new exercise routine.",
+          "points": [
+            "Ask for trainer credentials and the scope of coaching offered.",
+            "Read fees, renewal and cancellation terms in writing.",
+            "Confirm what is included and what costs extra."
+          ]
+        },
+        {
+          "heading": "Review hygiene, safety and accessibility",
+          "body": "Check cleaning arrangements for shared equipment, drinking-water access, changing rooms and emergency procedures. Ask about accessible entry and facilities if these matter to you. Choose a gym where staff can explain how equipment is used safely and how incidents or faults are handled.",
+          "points": [
+            "Review cleaning practices for high-touch equipment.",
+            "Check changing rooms, washrooms and accessibility facilities.",
+            "Ask how staff handle equipment faults or emergencies."
+          ]
+        }
+      ],
+      "faqs": [
+        {
+          "q": "Can I rely on a gym listing for current membership prices?",
+          "a": "Not always. Membership fees and offers change. Ask the gym for a written quotation and terms before paying."
+        },
+        {
+          "q": "What should I check before buying an annual membership?",
+          "a": "Review renewal, cancellation, pause and refund rules, plus the facilities and coaching actually included."
+        },
+        {
+          "q": "Do all gyms provide qualified personal trainers?",
+          "a": "No. Ask for the coach's credentials and confirm the service included in your membership."
+        }
+      ],
+      "sources": [
+        {
+          "label": "Department of Consumer Affairs",
+          "url": "https://consumeraffairs.nic.in/",
+          "note": "Consumer information and grievance resources for service contracts."
+        }
+      ]
+    }
   ]
 }
